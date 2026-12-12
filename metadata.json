@@ -1,0 +1,6 @@
+{
+  "name": "The Shadow Office",
+  "description": "The Shadow Office — The Org Chart Is Lying. A corporate management strategy simulation teaching Formal Organisation, Informal Organisation, Grapevine Communication, and Fayol's Principles of Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
